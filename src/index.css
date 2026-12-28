@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Pastel Surfaces from Stitch Design */
+  --color-pastel-lavender: #F3E8FF;
+  --color-pastel-pink: #FCE7F3;
+  --color-pastel-lavender-deep: #E9D5FF;
+  --color-pastel-pink-deep: #FBCFE8;
+
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #7800CE;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #F3E8FF;
+  --color-light-on-primary-container: #490080;
+
+  --color-light-secondary: #B4136D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FCE7F3;
+  --color-light-on-secondary-container: #640039;
+
+  --color-light-tertiary: #784700;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEEE0;
+  --color-light-on-tertiary-container: #492900;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FFF7FE;
+  --color-light-on-background: #1F1924;
+  --color-light-surface: #FFF7FE;
+  --color-light-surface-dim: #E1D6E5;
+  --color-light-surface-bright: #FFF7FE;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FBF0FF;
+  --color-light-surface-container: #F6EAF9;
+  --color-light-surface-container-high: #F0E4F3;
+  --color-light-surface-container-highest: #EADFEE;
+  --color-light-on-surface: #1F1924;
+  --color-light-surface-variant: #ECDEF3;
+  --color-light-on-surface-variant: #4D4354;
+  --color-light-outline: #7E7386;
+  --color-light-outline-variant: #CFC2D7;
+
+  /* Typography */
+  --font-headline: "Mali", "Prompt", sans-serif;
+  --font-title: "Prompt", sans-serif;
+  --font-body: "Prompt", sans-serif;
+  --font-label: "Prompt", sans-serif;
+  --font-mono: "Sono", monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    background-color: #FFF7FE;
+    color: #1F1924;
+    font-family: "Prompt", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  /* Custom discrete sensory slider matching Stitch lavender/purple theme */
+  input[type="range"].sensory-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 8px;
+    border-radius: 9999px;
+    outline: none;
+  }
+
+  input[type="range"].sensory-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 9999px;
+    background: #7800CE;
+    border: 3px solid #FFFFFF;
+    box-shadow: 0 2px 6px rgba(73, 0, 128, 0.25);
+    cursor: pointer;
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  input[type="range"].sensory-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+  }
+
+  input[type="range"].sensory-slider::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 9999px;
+    background: #7800CE;
+    border: 3px solid #FFFFFF;
+    box-shadow: 0 2px 6px rgba(73, 0, 128, 0.25);
+    cursor: pointer;
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  input[type="range"].sensory-slider:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 4px #E9D5FF, 0 2px 6px rgba(73, 0, 128, 0.25);
+  }
+
+  input[type="range"].sensory-slider:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 4px #E9D5FF, 0 2px 6px rgba(73, 0, 128, 0.25);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-receipt {
+    box-shadow: none !important;
+    border: 1.5px solid #CFC2D7 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+}

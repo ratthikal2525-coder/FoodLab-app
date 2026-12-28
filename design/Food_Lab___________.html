@@ -1,0 +1,912 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Lab &amp; โภชนาการ</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="20e5e76777431193===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-lavender': '#F3E8FF',
+        'pastel-pink': '#FCE7F3',
+        'pastel-lavender-deep': '#E9D5FF',
+        'pastel-pink-deep': '#FBCFE8',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#7800CE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F3E8FF',
+        'light-on-primary-container': '#490080',
+        'light-secondary': '#B4136D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCE7F3',
+        'light-on-secondary-container': '#640039',
+        'light-tertiary': '#784700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#492900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF7FE',
+        'light-on-background': '#1F1924',
+        'light-surface': '#FFF7FE',
+        'light-surface-dim': '#E1D6E5',
+        'light-surface-bright': '#FFF7FE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF0FF',
+        'light-surface-container': '#F6EAF9',
+        'light-surface-container-high': '#F0E4F3',
+        'light-surface-container-highest': '#EADFEE',
+        'light-on-surface': '#1F1924',
+        'light-surface-variant': '#ECDEF3',
+        'light-on-surface-variant': '#4D4354',
+        'light-outline': '#7E7386',
+        'light-outline-variant': '#CFC2D7',
+        'light-inverse-surface': '#342E39',
+        'light-inverse-on-surface': '#F8EDFC',
+        'light-inverse-primary': '#DDB8FF',
+        'dark-primary': '#DDB8FF',
+        'dark-on-primary': '#490080',
+        'dark-primary-container': '#490080',
+        'dark-on-primary-container': '#F3E8FF',
+        'dark-secondary': '#FFB0CD',
+        'dark-on-secondary': '#640039',
+        'dark-secondary-container': '#640039',
+        'dark-on-secondary-container': '#FCE7F3',
+        'dark-tertiary': '#FFB86B',
+        'dark-on-tertiary': '#492900',
+        'dark-tertiary-container': '#492900',
+        'dark-on-tertiary-container': '#FFEEE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17111B',
+        'dark-on-background': '#EADFEE',
+        'dark-surface': '#17111B',
+        'dark-surface-dim': '#17111B',
+        'dark-surface-bright': '#3D3742',
+        'dark-surface-container-lowest': '#110C16',
+        'dark-surface-container-low': '#1F1924',
+        'dark-surface-container': '#231D28',
+        'dark-surface-container-high': '#2E2832',
+        'dark-surface-container-highest': '#39323E',
+        'dark-on-surface': '#EADFEE',
+        'dark-surface-variant': '#4D4354',
+        'dark-on-surface-variant': '#CFC2D7',
+        'dark-outline': '#988CA0',
+        'dark-outline-variant': '#4D4354',
+        'dark-inverse-surface': '#EADFEE',
+        'dark-inverse-on-surface': '#342E39',
+        'dark-inverse-primary': '#861FDD',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Mali"', 'sans-serif'],
+        'title': ['"Prompt"', 'sans-serif'],
+        'body': ['"Prompt"', 'sans-serif'],
+        'label': ['"Prompt"', 'sans-serif'],
+        'mono': ['"Sono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Top App Header -->
+    <header class="bg-pastel-lavender border-b border-pastel-lavender-deep px-page-margin pt-gutter-xl pb-gutter-lg rounded-b-xl">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest border border-pastel-lavender-deep flex items-center justify-center text-light-primary shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">science</span>
+          </div>
+          <div>
+            <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-primary-container text-balance">
+              Food Lab &amp; โภชนาการ
+            </h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              บันทึกผลการทดลองและคำนวณโภชนาการ
+            </p>
+          </div>
+        </div>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container font-label text-label-sm border border-pastel-pink-deep shrink-0">
+          <span data-design-text-token="label-sm">Lab Report</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Section 1: Student Info, Menu & Dish Photo -->
+      <section aria-labelledby="section-student-heading">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="section-student-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+                1. ข้อมูลนักเรียน &amp; เมนู
+              </h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                กรอกชื่อผู้ทำแล็บและอัปโหลดรูปจานอาหาร
+              </p>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-pastel-lavender text-light-on-primary-container shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+            </span>
+          </header>
+
+          <div class="grid grid-cols-1 gap-gutter-md">
+            <!-- Student Name -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชื่อ-นามสกุล นักเรียน</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-gutter-md text-light-primary text-title-md pointer-events-none" aria-hidden="true">person</span>
+                <input id="studentName" type="text" value="น.ส. พิมพ์ชนก ใจดี" placeholder="เช่น น.ส. พิมพ์ชนก ใจดี" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-pastel-lavender-deep focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+              </div>
+            </label>
+
+            <!-- Class & Student ID -->
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชั้น / ห้อง</span>
+                <input id="studentClass" type="text" value="ม.5/2" placeholder="เช่น ม.5/2" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-pastel-lavender-deep focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">เลขที่ / รหัส</span>
+                <input id="studentNo" type="text" value="14" placeholder="เช่น 14" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-pastel-lavender-deep focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+              </label>
+            </div>
+
+            <!-- Menu Name -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชื่อเมนูอาหาร</span>
+              <input id="menuName" type="text" value="อกไก่นุ่มซอสเพสโต้ &amp; ควินัว" placeholder="เช่น ข้าวผัดควินัวอกไก่คลีน" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-pastel-lavender-deep focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+            </label>
+
+            <!-- Dish Photo Upload + Preview -->
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">รูปภาพจานอาหาร (พรีวิวได้)</span>
+              <input id="dishPhotoInput" type="file" accept="image/*" class="hidden">
+
+              <label for="dishPhotoInput" id="photoDropzone" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="cursor-pointer bg-light-surface-container-low rounded-lg border-2 border-dashed border-pastel-lavender-deep p-gutter-lg flex flex-col items-center text-center gap-gutter-sm hover:bg-pastel-lavender transition-colors duration-state-change ease-state-change">
+                <span class="w-11 h-11 rounded-full bg-pastel-pink text-light-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">add_a_photo</span>
+                </span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary-container">แตะเพื่อเลือกรูปจานอาหาร</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">รองรับ JPG, PNG (แสดงพรีวิวทันที)</span>
+              </label>
+
+              <!-- Preview Container -->
+              <div id="photoPreviewBox" hidden class="relative rounded-lg overflow-hidden border border-pastel-lavender-deep bg-light-surface-container-low">
+                <img id="photoPreviewImg" src alt="พรีวิวจานอาหาร" class="w-full h-48 object-cover">
+                <div class="p-gutter-sm bg-light-surface-container-lowest flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant">
+                  <span id="photoFileName" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface truncate">dish-photo.jpg</span>
+                  <div class="flex items-center gap-gutter-xs shrink-0">
+                    <label for="dishPhotoInput" class="cursor-pointer px-gutter-md py-gutter-xs rounded-full bg-pastel-lavender text-light-on-primary-container font-label text-label-sm">
+                      <span data-design-text-token="label-sm">เปลี่ยนรูป</span>
+                    </label>
+                    <button id="removePhotoBtn" type="button" aria-label="ลบรูปภาพ" class="w-7 h-7 rounded-full bg-light-error-container text-light-on-error-container inline-flex items-center justify-center">
+                      <span class="material-symbols-outlined text-label-lg" aria-hidden="true">close</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Section 2: Automatic Ingredient Calculation Table -->
+      <section aria-labelledby="section-ingredients-heading">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="section-ingredients-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+                2. ตารางคำนวณวัตถุดิบ
+              </h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                เพิ่ม/ลบแถวได้ คำนวณแคลอรี ต้นทุน และยอดรวมอัตโนมัติ
+              </p>
+            </div>
+            <button id="addIngredientBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-pastel-pink text-light-on-secondary-container border border-pastel-pink-deep font-label text-label-md hover:bg-pastel-pink-deep active:scale-95 transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-md">เพิ่มแถว</span>
+            </button>
+          </header>
+
+          <datalist id="ingredientSuggestions">
+            <option value="อกไก่ลอกหนัง"></option>
+            <option value="ควินัวหุงสุก"></option>
+            <option value="ซอสเพสโต้"></option>
+            <option value="ข้าวสวย"></option>
+            <option value="ข้าวกล้องหุงสุก"></option>
+            <option value="ไข่ไก่"></option>
+            <option value="หมูสับ"></option>
+            <option value="กุ้ง"></option>
+            <option value="ปลาแซลมอน"></option>
+            <option value="เต้าหู้"></option>
+            <option value="บรอกโคลี"></option>
+            <option value="แครอท"></option>
+            <option value="มะเขือเทศ"></option>
+            <option value="น้ำมันมะกอก"></option>
+            <option value="เนย"></option>
+            <option value="น้ำปลา"></option>
+            <option value="ซีอิ๊วขาว"></option>
+            <option value="ซอสหอยนางรม"></option>
+            <option value="น้ำตาลทราย"></option>
+            <option value="นมสด"></option>
+            <option value="อะโวคาโด"></option>
+          </datalist>
+
+          <!-- Responsive Ingredient Table -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-pastel-lavender text-light-on-primary-container">
+                <tr>
+                  <th scope="col" class="px-gutter-sm py-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">วัตถุดิบ &amp; ปริมาณ</span>
+                  </th>
+                  <th scope="col" class="px-gutter-sm py-gutter-sm text-right">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">ต้นทุน (฿)</span>
+                  </th>
+                  <th scope="col" class="px-gutter-sm py-gutter-sm text-right">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">kcal</span>
+                  </th>
+                  <th scope="col" class="px-gutter-xs py-gutter-sm text-center">
+                    <span class="sr-only">ลบ</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="ingredientTableBody" class="divide-y divide-light-outline-variant">
+                <!-- Rows rendered dynamically by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Automatic Totals Summary Strip -->
+          <div class="grid grid-cols-3 gap-gutter-sm bg-pastel-lavender rounded-md p-gutter-md border border-pastel-lavender-deep">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">รายการ</span>
+              <span id="totalItemsCount" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-primary-container tabular-nums">3 รายการ</span>
+            </div>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">ต้นทุนรวม</span>
+              <span id="totalCostDisplay" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">฿ 63.00</span>
+            </div>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">พลังงานรวม</span>
+              <span id="totalKcalDisplay" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">355 kcal</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Section 3: Tasting Note -->
+      <section aria-labelledby="section-tasting-heading">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 id="section-tasting-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+                3. Tasting Note
+              </h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">
+                ประเมินคะแนนตัวเอง 1–5 และบันทึกผลการทดลอง
+              </p>
+            </div>
+            <span id="avgScoreBadge" class="px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container font-mono text-mono-md tabular-nums shrink-0">
+              4.3 / 5
+            </span>
+          </header>
+
+          <!-- 4 Sensory Sliders -->
+          <div class="grid grid-cols-1 gap-gutter-md">
+            <!-- Taste -->
+            <label data-component-id="slider-discrete" data-component-type="slider" data-component-variant="discrete" class="flex flex-col gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">รสชาติ (Taste)</span>
+                <span id="scoreTasteVal" data-design-text-token="mono-md" class="font-mono text-mono-md px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container tabular-nums">5 / 5</span>
+              </div>
+              <input id="sliderTaste" type="range" min="1" max="5" value="5" step="1" class="w-full h-2 rounded-full appearance-none cursor-pointer bg-pastel-lavender-deep accent-light-primary">
+              <div class="flex justify-between text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">1 (ปรับปรุง)</span>
+                <span data-design-text-token="label-sm">3 (พอดี)</span>
+                <span data-design-text-token="label-sm">5 (ดีเยี่ยม)</span>
+              </div>
+            </label>
+
+            <!-- Aroma -->
+            <label data-component-id="slider-discrete" data-component-type="slider" data-component-variant="discrete" class="flex flex-col gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">กลิ่น (Aroma)</span>
+                <span id="scoreAromaVal" data-design-text-token="mono-md" class="font-mono text-mono-md px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container tabular-nums">4 / 5</span>
+              </div>
+              <input id="sliderAroma" type="range" min="1" max="5" value="4" step="1" class="w-full h-2 rounded-full appearance-none cursor-pointer bg-pastel-lavender-deep accent-light-primary">
+              <div class="flex justify-between text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">1 (ปรับปรุง)</span>
+                <span data-design-text-token="label-sm">3 (พอดี)</span>
+                <span data-design-text-token="label-sm">5 (ดีเยี่ยม)</span>
+              </div>
+            </label>
+
+            <!-- Color -->
+            <label data-component-id="slider-discrete" data-component-type="slider" data-component-variant="discrete" class="flex flex-col gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">สีสัน (Color)</span>
+                <span id="scoreColorVal" data-design-text-token="mono-md" class="font-mono text-mono-md px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container tabular-nums">4 / 5</span>
+              </div>
+              <input id="sliderColor" type="range" min="1" max="5" value="4" step="1" class="w-full h-2 rounded-full appearance-none cursor-pointer bg-pastel-lavender-deep accent-light-primary">
+              <div class="flex justify-between text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">1 (ปรับปรุง)</span>
+                <span data-design-text-token="label-sm">3 (พอดี)</span>
+                <span data-design-text-token="label-sm">5 (ดีเยี่ยม)</span>
+              </div>
+            </label>
+
+            <!-- Texture -->
+            <label data-component-id="slider-discrete" data-component-type="slider" data-component-variant="discrete" class="flex flex-col gap-gutter-xs bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">เนื้อสัมผัส (Texture)</span>
+                <span id="scoreTextureVal" data-design-text-token="mono-md" class="font-mono text-mono-md px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container tabular-nums">4 / 5</span>
+              </div>
+              <input id="sliderTexture" type="range" min="1" max="5" value="4" step="1" class="w-full h-2 rounded-full appearance-none cursor-pointer bg-pastel-lavender-deep accent-light-primary">
+              <div class="flex justify-between text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">1 (ปรับปรุง)</span>
+                <span data-design-text-token="label-sm">3 (พอดี)</span>
+                <span data-design-text-token="label-sm">5 (ดีเยี่ยม)</span>
+              </div>
+            </label>
+          </div>
+
+          <!-- Mistakes & Fixes -->
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ข้อผิดพลาดที่พบ / วิธีแก้ไข</span>
+            <textarea id="labNotes" rows="3" placeholder="จดบันทึกสิ่งที่สังเกตเห็น เช่น ไฟแรงเกินไปช่วงแรก วิธีแก้คือลดไฟกลางและพักเนื้อไก่ 3 นาที..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-pastel-lavender-deep focus:bg-light-surface-container-lowest transition-colors duration-state-change">อกไก่ด้านนอกสุกเร็วกว่าด้านในเล็กน้อย วิธีแก้ไขคือลดไฟเป็นไฟกลางและปิดฝาอบต่อ 2 นาที</textarea>
+          </label>
+        </article>
+      </section>
+
+      <!-- Section 4: Primary Action & Receipt Output -->
+      <div class="flex flex-col gap-gutter-md pb-gutter-xl">
+        <button id="generateReceiptBtn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-md hover:opacity-95 active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-lg">บันทึกและสร้างใบเสร็จส่งงาน</span>
+        </button>
+
+        <!-- Generated Assignment Receipt Card (shown on submit) -->
+        <section id="receiptSection" hidden aria-labelledby="receipt-heading">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-xl border-2 border-pastel-lavender-deep p-gutter-lg shadow-md flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between border-b border-dashed border-light-outline-variant pb-gutter-md gap-gutter-sm">
+              <div>
+                <h3 id="receipt-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary-container">
+                  ใบเสร็จส่งงาน Food Lab
+                </h3>
+                <p id="receiptMeta" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">
+                  #FL-20261228
+                </p>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-pastel-pink text-light-on-secondary-container font-label text-label-sm shrink-0">
+                <span data-design-text-token="label-sm">บันทึกสำเร็จ</span>
+              </span>
+            </header>
+
+            <div id="receiptBody" class="flex flex-col gap-gutter-sm text-body-md text-light-on-surface">
+              <!-- Populated dynamically -->
+            </div>
+
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dashed border-light-outline-variant">
+              <button id="copyReceiptBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-pastel-lavender text-light-on-primary-container font-label text-label-md hover:bg-pastel-lavender-deep transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span data-design-text-token="label-md">คัดลอกสรุป</span>
+              </button>
+              <button id="sendGasBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md hover:opacity-95 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_upload</span>
+                <span data-design-text-token="label-md">ส่งเข้า Sheets</span>
+              </button>
+            </footer>
+            <p id="gasStatusMsg" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-center text-light-on-primary-container bg-pastel-lavender rounded-sm p-gutter-sm">
+              <!-- Status feedback -->
+            </p>
+          </article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    /**
+     * ============================================================================
+     * GOOGLE APPS SCRIPT INTEGRATION CONFIG (Ready for Sheets + Drive)
+     * ============================================================================
+     * 1. Deploy your Google Apps Script as a Web App (Execute as: Me, Access: Anyone).
+     * 2. Paste your Web App URL into GAS_WEB_APP_URL below.
+     * 3. Expected Apps Script doPost(e) handler:
+     *    - Parse JSON: const data = JSON.parse(e.postData.contents);
+     *    - Upload photo (if data.photoBase64 exists) to DriveApp.getFolderById(FOLDER_ID)
+     *      using Utilities.base64Decode(data.photoBase64) and get file.getUrl().
+     *    - Append row to SpreadsheetApp: [timestamp, studentName, studentClass,
+     *      studentNo, menuName, totalCost, totalKcal, avgScore, notes, photoUrl,
+     *      JSON.stringify(data.ingredients)].
+     */
+    const GOOGLE_APPS_SCRIPT_CONFIG = {
+      GAS_WEB_APP_URL: "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",
+      DRIVE_FOLDER_ID: "YOUR_GOOGLE_DRIVE_FOLDER_ID"
+    };
+
+    // Initial state
+    let uploadedPhotoBase64 = "";
+    let uploadedPhotoMime = "";
+    let uploadedPhotoName = "";
+
+    const NUTRITION_DB = [
+      { keys: ["อกไก่ลอกหนัง", "อกไก่"], kcalPer100g: 110, tbspGrams: 15 },
+      { keys: ["หมูสับ", "เนื้อหมู", "หมู"], kcalPer100g: 242, tbspGrams: 15 },
+      { keys: ["กุ้ง"], kcalPer100g: 99, tbspGrams: 15 },
+      { keys: ["ปลาแซลมอน", "แซลมอน"], kcalPer100g: 208, tbspGrams: 15 },
+      { keys: ["ไข่ไก่", "ไข่"], kcalPer100g: 143, tbspGrams: 15 },
+      { keys: ["เต้าหู้"], kcalPer100g: 76, tbspGrams: 15 },
+      { keys: ["ข้าวกล้องหุงสุก", "ข้าวกล้อง"], kcalPer100g: 111, tbspGrams: 15 },
+      { keys: ["ข้าวสวย", "ข้าว"], kcalPer100g: 130, tbspGrams: 15 },
+      { keys: ["ควินัวหุงสุก", "ควินัว"], kcalPer100g: 120, tbspGrams: 15 },
+      { keys: ["เส้นพาสต้า", "สปาเกตตี", "พาสต้า"], kcalPer100g: 158, tbspGrams: 15 },
+      { keys: ["ขนมปังโฮลวีต", "ขนมปัง"], kcalPer100g: 247, tbspGrams: 15 },
+      { keys: ["บรอกโคลี"], kcalPer100g: 34, tbspGrams: 10 },
+      { keys: ["แครอท"], kcalPer100g: 41, tbspGrams: 10 },
+      { keys: ["มะเขือเทศ"], kcalPer100g: 18, tbspGrams: 15 },
+      { keys: ["ผักโขม", "ผักกาด", "ผัก"], kcalPer100g: 23, tbspGrams: 10 },
+      { keys: ["กระเทียม"], kcalPer100g: 149, tbspGrams: 10 },
+      { keys: ["น้ำมันมะกอก", "น้ำมันพืช", "น้ำมัน"], kcalPer100g: 884, tbspGrams: 13.5 },
+      { keys: ["เนย"], kcalPer100g: 717, tbspGrams: 14 },
+      { keys: ["ซอสเพสโต้", "เพสโต้"], kcalPer100g: 300, tbspGrams: 15 },
+      { keys: ["น้ำปลา", "ซีอิ๊วขาว", "ซีอิ๊ว"], kcalPer100g: 53, tbspGrams: 15 },
+      { keys: ["ซอสหอยนางรม", "น้ำมันหอย"], kcalPer100g: 51, tbspGrams: 18 },
+      { keys: ["น้ำตาลทราย", "น้ำตาล"], kcalPer100g: 387, tbspGrams: 12.5 },
+      { keys: ["น้ำผึ้ง"], kcalPer100g: 304, tbspGrams: 21 },
+      { keys: ["นมสด", "นมจืด", "นม"], kcalPer100g: 61, tbspGrams: 15 },
+      { keys: ["โยเกิร์ต"], kcalPer100g: 59, tbspGrams: 15 },
+      { keys: ["ชีส"], kcalPer100g: 402, tbspGrams: 10 },
+      { keys: ["อะโวคาโด"], kcalPer100g: 160, tbspGrams: 15 }
+    ];
+
+    function estimateIngredientKcal(name, amount, unit) {
+      const cleanName = (name || "").trim().toLowerCase();
+      const numAmount = parseFloat(amount) || 0;
+      if (!cleanName || numAmount <= 0) return null;
+      const match = NUTRITION_DB.find((entry) =>
+        entry.keys.some((k) => cleanName.includes(k) || k.includes(cleanName))
+      );
+      if (!match) return null;
+      const grams = unit === "ช้อนโต๊ะ" ? numAmount * match.tbspGrams : numAmount;
+      return Math.round((grams / 100) * match.kcalPer100g);
+    }
+
+    let ingredients = [
+      { id: 1, name: "อกไก่ลอกหนัง", amount: 150, unit: "กรัม", cost: 35, kcal: 165, manualKcal: false },
+      { id: 2, name: "ควินัวหุงสุก", amount: 120, unit: "กรัม", cost: 20, kcal: 144, manualKcal: false },
+      { id: 3, name: "ซอสเพสโต้", amount: 1, unit: "ช้อนโต๊ะ", cost: 8, kcal: 45, manualKcal: false }
+    ];
+
+    const tbody = document.getElementById("ingredientTableBody");
+    const totalItemsCount = document.getElementById("totalItemsCount");
+    const totalCostDisplay = document.getElementById("totalCostDisplay");
+    const totalKcalDisplay = document.getElementById("totalKcalDisplay");
+
+    function renderIngredients() {
+      tbody.innerHTML = "";
+      ingredients.forEach((item) => {
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-light-surface-container-low transition-colors duration-state-change";
+        tr.innerHTML = `
+          <td class="px-gutter-sm py-gutter-sm align-top">
+            <div class="flex flex-col gap-gutter-xs">
+              <input
+                type="text"
+                list="ingredientSuggestions"
+                value="${escapeHtml(item.name)}"
+                placeholder="ชื่อวัตถุดิบ (เช่น อกไก่, ข้าวสวย)"
+                aria-label="ชื่อวัตถุดิบ"
+                data-id="${item.id}"
+                data-field="name"
+                class="ing-input w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-pastel-lavender-deep"
+              >
+              <div class="flex items-center gap-gutter-xs">
+                <input
+                  type="number"
+                  min="0"
+                  step="any"
+                  value="${item.amount}"
+                  aria-label="ปริมาณ"
+                  data-id="${item.id}"
+                  data-field="amount"
+                  class="ing-input w-16 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-xs py-gutter-xs font-mono text-body-sm text-light-on-surface text-right tabular-nums focus:border-light-primary"
+                >
+                <select
+                  aria-label="หน่วย"
+                  data-id="${item.id}"
+                  data-field="unit"
+                  class="ing-input rounded-sm border border-light-outline-variant bg-light-surface-container-lowest pl-gutter-xs pr-6 py-gutter-xs font-body text-body-sm text-light-on-surface focus:border-light-primary"
+                >
+                  <option value="กรัม" ${item.unit === "กรัม" ? "selected" : ""}>กรัม</option>
+                  <option value="ช้อนโต๊ะ" ${item.unit === "ช้อนโต๊ะ" ? "selected" : ""}>ช้อนโต๊ะ</option>
+                </select>
+              </div>
+            </div>
+          </td>
+          <td class="px-gutter-sm py-gutter-sm align-top text-right">
+            <input
+              type="number"
+              min="0"
+              step="0.5"
+              value="${item.cost}"
+              aria-label="ต้นทุนบาท"
+              data-id="${item.id}"
+              data-field="cost"
+              class="ing-input w-16 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-xs py-gutter-xs font-mono text-body-sm text-light-on-surface text-right tabular-nums focus:border-light-primary"
+            >
+          </td>
+          <td class="px-gutter-sm py-gutter-sm align-top text-right">
+            <input
+              type="number"
+              min="0"
+              step="1"
+              value="${item.kcal}"
+              aria-label="แคลอรี"
+              data-id="${item.id}"
+              data-field="kcal"
+              class="ing-input w-16 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-xs py-gutter-xs font-mono text-body-sm text-light-on-surface text-right tabular-nums focus:border-light-primary"
+            >
+          </td>
+          <td class="px-gutter-xs py-gutter-sm align-top text-center">
+            <button
+              type="button"
+              data-remove-id="${item.id}"
+              aria-label="ลบวัตถุดิบ"
+              data-component-id="button-icon"
+              data-component-type="button"
+              data-component-variant="icon"
+              class="remove-row-btn inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-error-container text-light-on-error-container hover:opacity-90 active:scale-95 transition-transform duration-state-change"
+            >
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+            </button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+      updateTotals();
+    }
+
+    function updateTotals() {
+      const totalCost = ingredients.reduce((sum, r) => sum + (parseFloat(r.cost) || 0), 0);
+      const totalKcal = ingredients.reduce((sum, r) => sum + (parseFloat(r.kcal) || 0), 0);
+      totalItemsCount.textContent = `${ingredients.length} รายการ`;
+      totalCostDisplay.textContent = `฿ ${totalCost.toFixed(2)}`;
+      totalKcalDisplay.textContent = `${Math.round(totalKcal)} kcal`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function handleIngredientChange(e) {
+      const target = e.target;
+      if (!target.classList.contains("ing-input")) return;
+      const id = Number(target.dataset.id);
+      const field = target.dataset.field;
+      const row = ingredients.find((r) => r.id === id);
+      if (!row) return;
+
+      if (field === "name") {
+        row.name = target.value;
+        row.manualKcal = false;
+      } else if (field === "unit") {
+        row.unit = target.value;
+      } else if (field === "amount") {
+        row.amount = parseFloat(target.value) || 0;
+      } else if (field === "kcal") {
+        row.kcal = parseFloat(target.value) || 0;
+        row.manualKcal = true;
+      } else {
+        row[field] = parseFloat(target.value) || 0;
+      }
+
+      if ((field === "name" || field === "amount" || field === "unit") && !row.manualKcal) {
+        const autoKcal = estimateIngredientKcal(row.name, row.amount, row.unit);
+        if (autoKcal !== null) {
+          row.kcal = autoKcal;
+          const kcalInput = tbody.querySelector(`input[data-id="${id}"][data-field="kcal"]`);
+          if (kcalInput) kcalInput.value = autoKcal;
+        }
+      }
+      updateTotals();
+    }
+
+    // Delegate input & select changes in ingredient table
+    tbody.addEventListener("input", handleIngredientChange);
+    tbody.addEventListener("change", handleIngredientChange);
+
+    // Delegate delete row
+    tbody.addEventListener("click", (e) => {
+      const btn = e.target.closest(".remove-row-btn");
+      if (!btn) return;
+      const id = Number(btn.dataset.removeId);
+      ingredients = ingredients.filter((r) => r.id !== id);
+      renderIngredients();
+    });
+
+    // Add row button
+    document.getElementById("addIngredientBtn").addEventListener("click", () => {
+      const nextId = ingredients.length ? Math.max(...ingredients.map((i) => i.id)) + 1 : 1;
+      ingredients.push({ id: nextId, name: "", amount: 0, unit: "กรัม", cost: 0, kcal: 0 });
+      renderIngredients();
+    });
+
+    // Photo Upload + Preview
+    const dishPhotoInput = document.getElementById("dishPhotoInput");
+    const photoDropzone = document.getElementById("photoDropzone");
+    const photoPreviewBox = document.getElementById("photoPreviewBox");
+    const photoPreviewImg = document.getElementById("photoPreviewImg");
+    const photoFileName = document.getElementById("photoFileName");
+
+    dishPhotoInput.addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      uploadedPhotoName = file.name;
+      uploadedPhotoMime = file.type;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const dataUrl = ev.target.result;
+        photoPreviewImg.src = dataUrl;
+        photoFileName.textContent = file.name;
+        uploadedPhotoBase64 = String(dataUrl).split(",")[1] || "";
+        photoDropzone.hidden = true;
+        photoPreviewBox.hidden = false;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById("removePhotoBtn").addEventListener("click", () => {
+      dishPhotoInput.value = "";
+      uploadedPhotoBase64 = "";
+      uploadedPhotoMime = "";
+      uploadedPhotoName = "";
+      photoPreviewImg.src = "";
+      photoPreviewBox.hidden = true;
+      photoDropzone.hidden = false;
+    });
+
+    // Tasting Note Sliders
+    const sliders = [
+      { input: "sliderTaste", display: "scoreTasteVal" },
+      { input: "sliderAroma", display: "scoreAromaVal" },
+      { input: "sliderColor", display: "scoreColorVal" },
+      { input: "sliderTexture", display: "scoreTextureVal" }
+    ];
+
+    function updateSliderScores() {
+      let sum = 0;
+      sliders.forEach((s) => {
+        const val = Number(document.getElementById(s.input).value);
+        document.getElementById(s.display).textContent = `${val} / 5`;
+        sum += val;
+      });
+      const avg = (sum / sliders.length).toFixed(1);
+      document.getElementById("avgScoreBadge").textContent = `${avg} / 5`;
+    }
+
+    sliders.forEach((s) => {
+      document.getElementById(s.input).addEventListener("input", updateSliderScores);
+    });
+
+    // Build Structured Payload (used for Receipt + Google Apps Script)
+    function collectLabPayload() {
+      const totalCost = ingredients.reduce((sum, r) => sum + (parseFloat(r.cost) || 0), 0);
+      const totalKcal = ingredients.reduce((sum, r) => sum + (parseFloat(r.kcal) || 0), 0);
+      const taste = Number(document.getElementById("sliderTaste").value);
+      const aroma = Number(document.getElementById("sliderAroma").value);
+      const color = Number(document.getElementById("sliderColor").value);
+      const texture = Number(document.getElementById("sliderTexture").value);
+      const avgScore = ((taste + aroma + color + texture) / 4).toFixed(1);
+
+      return {
+        receiptId: `FL-${new Date().toISOString().slice(0, 10).replace(/-/g, "")}-${Math.floor(100 + Math.random() * 900)}`,
+        submittedAt: new Date().toLocaleString("th-TH"),
+        studentName: document.getElementById("studentName").value.trim() || "ไม่ระบุชื่อ",
+        studentClass: document.getElementById("studentClass").value.trim() || "-",
+        studentNo: document.getElementById("studentNo").value.trim() || "-",
+        menuName: document.getElementById("menuName").value.trim() || "ไม่ระบุชื่อเมนู",
+        ingredients: ingredients.map((i) => ({ ...i })),
+        totalCost: Number(totalCost.toFixed(2)),
+        totalKcal: Math.round(totalKcal),
+        tastingNote: { taste, aroma, color, texture, avgScore: Number(avgScore) },
+        notes: document.getElementById("labNotes").value.trim() || "-",
+        photoName: uploadedPhotoName || "",
+        photoMime: uploadedPhotoMime || "",
+        photoBase64: uploadedPhotoBase64 || "",
+        driveFolderId: GOOGLE_APPS_SCRIPT_CONFIG.DRIVE_FOLDER_ID
+      };
+    }
+
+    let lastPayload = null;
+
+    document.getElementById("generateReceiptBtn").addEventListener("click", () => {
+      lastPayload = collectLabPayload();
+      try {
+        localStorage.setItem("foodlab_last_submission", JSON.stringify({ ...lastPayload, photoBase64: "" }));
+      } catch (err) {
+        // Sandboxed preview ignores localStorage errors
+      }
+
+      document.getElementById("receiptMeta").textContent = `#${lastPayload.receiptId} • ${lastPayload.submittedAt}`;
+      const body = document.getElementById("receiptBody");
+      body.innerHTML = `
+        <div class="flex justify-between gap-gutter-sm">
+          <span class="text-light-on-surface-variant">นักเรียน:</span>
+          <span class="font-medium text-right">${escapeHtml(lastPayload.studentName)} (${escapeHtml(lastPayload.studentClass)} เลขที่ ${escapeHtml(lastPayload.studentNo)})</span>
+        </div>
+        <div class="flex justify-between gap-gutter-sm">
+          <span class="text-light-on-surface-variant">เมนูทดลอง:</span>
+          <span class="font-medium text-light-on-primary-container text-right">${escapeHtml(lastPayload.menuName)}</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm bg-light-surface-container-low rounded-md p-gutter-sm border border-light-outline-variant">
+          <div>
+            <span class="text-body-sm text-light-on-surface-variant block">ต้นทุนรวม (${lastPayload.ingredients.length} อย่าง)</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">฿ ${lastPayload.totalCost.toFixed(2)}</span>
+          </div>
+          <div class="text-right">
+            <span class="text-body-sm text-light-on-surface-variant block">พลังงานรวม</span>
+            <span class="font-mono text-mono-md text-light-secondary tabular-nums">${lastPayload.totalKcal} kcal</span>
+          </div>
+        </div>
+        <div class="flex justify-between items-center gap-gutter-sm">
+          <span class="text-light-on-surface-variant">Tasting Note (เฉลี่ย):</span>
+          <span class="font-mono text-mono-md text-light-on-surface tabular-nums">${lastPayload.tastingNote.avgScore} / 5 (รส ${lastPayload.tastingNote.taste} • กลิ่น ${lastPayload.tastingNote.aroma} • สี ${lastPayload.tastingNote.color} • เนื้อ ${lastPayload.tastingNote.texture})</span>
+        </div>
+        <div class="bg-pastel-pink rounded-sm p-gutter-sm text-body-sm text-light-on-secondary-container">
+          <span class="font-label text-label-sm block">ข้อผิดพลาด &amp; วิธีแก้ไข:</span>
+          <span>${escapeHtml(lastPayload.notes)}</span>
+        </div>
+      `;
+
+      const receiptSection = document.getElementById("receiptSection");
+      receiptSection.hidden = false;
+      receiptSection.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    // Copy summary text
+    document.getElementById("copyReceiptBtn").addEventListener("click", async () => {
+      if (!lastPayload) return;
+      const summaryText = [
+        `ใบเสร็จส่งงาน Food Lab (#${lastPayload.receiptId})`,
+        `นักเรียน: ${lastPayload.studentName} (${lastPayload.studentClass} เลขที่ ${lastPayload.studentNo})`,
+        `เมนู: ${lastPayload.menuName}`,
+        `ต้นทุนรวม: ${lastPayload.totalCost.toFixed(2)} บาท | พลังงานรวม: ${lastPayload.totalKcal} kcal`,
+        `Tasting Note: รส ${lastPayload.tastingNote.taste}/5, กลิ่น ${lastPayload.tastingNote.aroma}/5, สี ${lastPayload.tastingNote.color}/5, เนื้อสัมผัส ${lastPayload.tastingNote.texture}/5 (เฉลี่ย ${lastPayload.tastingNote.avgScore}/5)`,
+        `ข้อผิดพลาด/วิธีแก้ไข: ${lastPayload.notes}`
+      ].join("\n");
+
+      const statusEl = document.getElementById("gasStatusMsg");
+      try {
+        await navigator.clipboard.writeText(summaryText);
+        statusEl.textContent = "คัดลอกสรุปใบเสร็จส่งงานเรียบร้อยแล้ว";
+      } catch (e) {
+        statusEl.textContent = "พร้อมส่ง! (เลือกข้อความด้านบนเพื่อคัดลอก)";
+      }
+      statusEl.hidden = false;
+    });
+
+    // Ready-to-connect Google Apps Script submission function
+    async function submitToGoogleAppsScript(payload) {
+      const response = await fetch(GOOGLE_APPS_SCRIPT_CONFIG.GAS_WEB_APP_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      return response;
+    }
+
+    document.getElementById("sendGasBtn").addEventListener("click", async () => {
+      if (!lastPayload) return;
+      const statusEl = document.getElementById("gasStatusMsg");
+      statusEl.hidden = false;
+
+      if (GOOGLE_APPS_SCRIPT_CONFIG.GAS_WEB_APP_URL.includes("YOUR_DEPLOYMENT_ID")) {
+        statusEl.textContent = "โครงสร้างพร้อมเชื่อมต่อ Google Apps Script แล้ว — ใส่ URL ของ Web App เพื่อส่งเข้า Sheets & Drive ได้ทันที";
+        return;
+      }
+
+      statusEl.textContent = "กำลังส่งข้อมูลเข้า Google Sheets และอัปโหลดรูปเข้า Drive...";
+      try {
+        await submitToGoogleAppsScript(lastPayload);
+        statusEl.textContent = "ส่งข้อมูลเข้า Google Sheets เรียบร้อยแล้ว!";
+      } catch (err) {
+        statusEl.textContent = "ไม่สามารถเชื่อมต่อ Google Apps Script ได้ กรุณาตรวจสอบ URL";
+      }
+    });
+
+    // Initialize
+    renderIngredients();
+    updateSliderScores();
+  </script>
+
+
+</body></html>

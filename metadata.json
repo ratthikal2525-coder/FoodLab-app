@@ -1,0 +1,6 @@
+{
+  "name": "Food Lab & โภชนาการ",
+  "description": "บันทึกผลการทดลองทำอาหาร คำนวณแคลอรีและต้นทุนวัตถุดิบอัตโนมัติ ประเมิน Tasting Note และสร้างใบเสร็จส่งงาน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
